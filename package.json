@@ -1,0 +1,11 @@
+{
+  "name": "stalker-unidentified-companion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser voice companion that answers to the name virus",
+  "scripts": {
+    "test": "node --test test/",
+    "start": "python3 -m http.server 8000"
+  }
+}
