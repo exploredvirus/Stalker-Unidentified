@@ -68,7 +68,7 @@ async function handle(transcript, { requireName }) {
 const recognizer = createRecognizer({
   onTranscript: (transcript) => handle(transcript, { requireName: true }),
   onError: (error) => {
-    status.textContent = `mic error: ${error}`;
+    if (recognizer?.listening) status.textContent = `mic error: ${error}`;
   },
 });
 
