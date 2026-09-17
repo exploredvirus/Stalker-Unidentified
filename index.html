@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Companion</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <canvas id="face" aria-label="pixel companion face"></canvas>
+      <p id="status">sleeping</p>
+      <button id="listen" type="button">start listening</button>
+      <div id="log" aria-live="polite"></div>
+      <form id="text-form">
+        <input id="text-input" type="text" placeholder="type instead of talking" autocomplete="off" />
+        <button type="submit">send</button>
+      </form>
+      <label id="key-label">
+        OpenAI key (optional, stays in this browser)
+        <input id="api-key" type="password" placeholder="sk-..." autocomplete="off" />
+      </label>
+    </main>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
